@@ -1,7 +1,5 @@
 # tMtCup
 
-[Ir al sitio](https://tmtcup.vercel.app/)
-
 tMtCup nació para llevar a la cancha un torneo de fútbol que se organizaba en Excel. Antes, registrar un marcador y actualizar la clasificación eran dos tareas distintas. La plataforma conectó la agenda de cada cancha, el acta del partido y el cuadro de eliminación. Así, el resultado registrado por la organización también sirvió para calcular las posiciones y definir el siguiente cruce.
 
 ## El torneo desde la tribuna
